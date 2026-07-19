@@ -1,0 +1,41 @@
+# ------------------------------------------------------------
+# Xilinx Vivado generated files (safe to exclude from Git)
+# ------------------------------------------------------------
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Logs / journals / backups
+*.jou
+*.log
+*.str
+*.backup.*
+*.pb
+*.wdb
+*.rlx
+*.rtti
+*.svtype
+*.type
+*.reloc
+*.mem
+*.dbg
+*.xdbg
+*.sdb
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~
+
+# ------------------------------------------------------------
+# Keep (tracked explicitly, force-added where needed):
+#   RV32I.srcs/**            -> all Verilog sources + testbench
+#   RV32I.xpr                -> Vivado project file
+#   Processor_tb_behav.wcfg  -> waveform view config
+#   Program.hex              -> test program image
+#   Waveform.png             -> simulation capture
+#   RV32I_Single_Cycle_Processor_Report.pdf
+# ------------------------------------------------------------
